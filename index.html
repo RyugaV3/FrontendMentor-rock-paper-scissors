@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <title>Frontend Mentor | Rock, Paper, Scissors</title>
+  </head>
+  <body>
+    <!-- Rules Modal -->
+    <div class="rules-modal">
+      <div class="rules-content">
+        <div class="rules-header">
+          <h2>RULES</h2>
+          <button class="close-btn">
+            <img src="./assets/images/icon-close.svg" alt="close" />
+          </button>
+        </div>
+        <img src="./assets/images/image-rules.svg" alt="Game Rules" />
+      </div>
+    </div>
+
+    <!-- Main App -->
+    <div class="app">
+      <!-- Header -->
+      <header class="header">
+        <img src="./assets/images/logo.svg" alt="logo" />
+
+        <div class="score-box">
+          <p>SCORE</p>
+          <h1 id="score">0</h1>
+        </div>
+      </header>
+
+      <!-- Game Screen -->
+      <section class="game-screen">
+        <div class="game-board">
+          <img
+            class="triangle"
+            src="./assets/images/bg-triangle.svg"
+            alt="triangle"
+          />
+
+          <button class="choice rock">
+            <img src="./assets/images/icon-rock.svg" alt="rock" />
+          </button>
+
+          <button class="choice paper">
+            <img src="./assets/images/icon-paper.svg" alt="paper" />
+          </button>
+
+          <button class="choice scissors">
+            <img src="./assets/images/icon-scissors.svg" alt="scissors" />
+          </button>
+        </div>
+      </section>
+
+      <!-- Result Screen -->
+      <section class="result-screen hidden">
+        <div class="player">
+          <h3>YOU PICKED</h3>
+          <div class="choice-display"></div>
+        </div>
+
+        <div class="result">
+          <h2 id="result-text">YOU WIN</h2>
+          <button class="play-again">PLAY AGAIN</button>
+        </div>
+
+        <div class="house">
+          <h3>THE HOUSE PICKED</h3>
+          <div class="choice-display empty"></div>
+        </div>
+      </section>
+
+      <!-- Rules Button -->
+      <button class="rules-btn">RULES</button>
+    </div>
+
+    <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="#">Joshua Chong</a>.
+    </footer>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
