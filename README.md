@@ -10,19 +10,19 @@ A fun and responsive Rock, Paper, Scissors game webpage built with,
 
 ### Desktop
 
-![Desktop Screenshot] (./screenshots/screenshot 1.png)
+![Desktop Screenshot](./screenshots/desktop.png)
 
 ### Gameplay
 
-![Gameplay Screenshot] (./screenshots/screenshot 2.png)
+![Gameplay Screenshot](./screenshots/gameplay.png)
 
 ### Mobile
 
-![Mobile Screenshot] (./screenshots/screenshot 3.png)
+![Mobile Screenshot](./screenshots/mobile.png)
 
 ### Mobile Gameplay
 
-![Mobile Gameplay Screenshot] (./screenshots/screenshot 4.png)
+![Mobile Gameplay Screenshot](./screenshots/mobile-gameplay.png)
 
 ### Links
 
