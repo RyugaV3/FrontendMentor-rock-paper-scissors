@@ -62,10 +62,9 @@ Throughout this project, I learned and strengthened my understanding of:
 - CSS animations and keyframes
 - Positioning with transform
 - CSS transitions
-- Z-Index
+- z-Index
 - Flexbox
-- and many other CSS concepts.
-
+  
 On JavaScript side, I also gained experience working with:
 
 - The audio API
