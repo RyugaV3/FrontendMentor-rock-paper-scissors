@@ -26,8 +26,8 @@ A fun and responsive Rock, Paper, Scissors game webpage built with,
 
 ### Links
 
-- Live Site URL: [Live Site](https://your-live-site-url.com)
-- GitHub Repository: [Source Code](https://your-live-site-url.com)
+- Live Site URL: [Live Site](https://ryugav3.github.io/FrontendMentor-rock-paper-scissors/)
+- GitHub Repository: [Source Code](https://github.com/RyugaV3/FrontendMentor-rock-paper-scissors)
 - Frontend Mentor Challenge URL: [Challenge URL](https://www.frontendmentor.io/challenges/rock-paper-scissors-game-pTgwgvgH)
 
 ## BUILT WITH
