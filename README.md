@@ -2,9 +2,9 @@
 
 ## OVERVIEW
 
-A fun and responsive Rock, Paper, Scissors game webpage built with,
-
-- Vanilla HTML, CSS, JavaScript
+A responsive Rock, Paper, Scissors game built with vanilla
+HTML, CSS, and JavaScript, featuring animated gameplay,
+interactive sound effects, and score tracking.
 
 ## SCREENSHOT
 
@@ -33,22 +33,22 @@ A fun and responsive Rock, Paper, Scissors game webpage built with,
 ## BUILT WITH
 
 - Semantic HTML5 markup
-- CSS custom properties
+- CSS3
 - Flexbox
 - CSS Grid
-- Mobile-first workflow
-- JavaScript (ES6)
+- Responsive web design
+- Vanilla JavaScript (ES6+)
 
 ## FEATURES
 
-- Responsive desktop & mobile layout
-- Rock, Paper, Scissors gameplay
-- Animated reveal sequence
-- Winner glow animation
-- Sound effects
-- Rules modal
-- Score tracking
-- End game at 20 points
+- Responsive desktop and mobile layouts
+- Rock, Paper, Scissors gameplay against the computer
+- Sequential player and house choice reveal animations
+- Animated multi-layer winner glow
+- Interactive sound effects for gameplay events
+- Interactive rules modal
+- Dynamic score tracking
+- End-game alert and automatic reset at 20 points
 
 ## WHAT I LEARNED
 
@@ -79,10 +79,11 @@ On JavaScript side, I also gained experience working with:
 
 ## FUTURE IMPROVEMENTS
 
-- Persistent score using Local Storage
+- Persistent score using localStorage
 - Bonus game mode: Rock, Paper, Scissors, Lizard, Spock
-- Better end-game modal
-- More animations
+- Custom end-game celebration modal
+- Confetti animation upon reaching 20 points
+- Additional gameplay animations
 
 ## AI COLLABORATIONS
 
