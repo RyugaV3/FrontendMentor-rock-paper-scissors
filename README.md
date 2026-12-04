@@ -87,21 +87,23 @@ On JavaScript side, I also gained experience working with:
 
 ## AI COLLABORATIONS
 
-Throughout this project, ChatGPT has been my programming mentor and collaborative assistant. It played a significant role in helping me learn and by guiding me through problems rather than simply providing answers.
+Throughout this project, ChatGPT has been my programming mentor and collaborative assistant. It played a significant role in helping me learn by guiding me through problems rather than simply providing answers.
 
-During development process ChatGPT helped me with:
+During the development process, ChatGPT helped me with:
 
-- Explaning concepts in depth
-- Debugging, syntax, logic, UI issues
+- Explaining concepts in depth
+- Debugging syntax, logic, and UI issues
 - Reviewing and improving code structure and organization
-- Discussion software architecture and function responsibilities
+- Discussing software architecture and function responsibilities
 - Refining responsive layouts
-- Spent alot of time with me fine-tuning UI details until I am satisfied
+- Fine-tuning UI details until I was satisfied with the results
 - Comparing alternative approaches
 - Reviewing project quality and testing
-- Answering countless programming questions that arose
+- Answering countless programming questions that arose throughout development
 
-ChatGPT encouraged me to think and helped me understand behind every decisions whether small or big. Hence, strengthening my confidence in building projects and problem solving skills. While ChatGPT provided guidance, explanations, reviews, and technical assistance, I was responsible for implementing, refining, testing, and making the final decisions throughout development.
+ChatGPT encouraged me to think critically and helped me understand the reasoning behind every development decision, whether big or small. This strengthened my confidence in building projects and improved my problem-solving skills.
+
+While ChatGPT provided guidance, explanations, reviews, and technical assistance, I was responsible for implementing, refining, testing, and making the final decisions throughout development.
 
 ## AUTHOR
 
